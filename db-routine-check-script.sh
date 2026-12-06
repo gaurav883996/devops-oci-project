@@ -17,6 +17,7 @@
 # Example:
 #   POSTGRES_HOST=localhost POSTGRES_PORT=5432 ./check_db.sh
 # this is comment for the merge conflict
+# create merge conflict here
 set -Eeuo pipefail
 
 # Connection settings can be overridden with environment variables.
